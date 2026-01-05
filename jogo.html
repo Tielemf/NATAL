@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Dragon Ball Kids - Jogo</title>
+    <link rel="stylesheet" href="style.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik+Glitch&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1 class="titulo-animado">DRAGON BALL KIDS</h1>
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="personagens.html">Personagens</a>
+        <a href="jogo.html">Jogo</a>
+    </nav>
+</header>
+
+<h2 class="titulo-jogo">Clique nas 7 Esferas do Dragão!</h2>
+
+<section class="jogo-container">
+    <div class="esferas">
+        <img class="esfera" src="https://i.imgur.com/5qz3xkO.png">
+        <img class="esfera" src="https://i.imgur.com/5qz3xkO.png">
+        <img class="esfera" src="https://i.imgur.com/5qz3xkO.png">
+        <img class="esfera" src="https://i.imgur.com/5qz3xkO.png">
+        <img class="esfera" src="https://i.imgur.com/5qz3xkO.png">
+        <img class="esfera" src="https://i.imgur.com/5qz3xkO.png">
+        <img class="esfera" src="https://i.imgur.com/5qz3xkO.png">
+    </div>
+</section>
+
+<script>
+let cont = 0;
+const esferas = document.querySelectorAll(".esfera");
+
+esferas.forEach(esfera => {
+    esfera.addEventListener("click", () => {
+        if (!esfera.classList.contains("pegou")) {
+            esfera.classList.add("pegou");
+            cont++;
+
+            if (cont === 7) {
+                alert("PARABÉNS! Você reuniu as 7 Esferas do Dragão!");
+            }
+        }
+    });
+});
+</script>
+
+
+
+<footer class="rodape">
+    <img src="https://i.imgur.com/5qz3xkO.png" class="rodape-img">
+    <p>Encontre todas as 7 esferas para fazer o desejo!</p>
+</footer>
+
+
+</body>
+</html>

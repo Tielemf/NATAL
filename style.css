@@ -1,0 +1,152 @@
+body {
+    margin: 0;
+    background: linear-gradient(45deg, #1e90ff, #00b4d8, #ff8c42, #ffa62b);
+    font-family: Arial, sans-serif;
+    background-size: 400% 400%;
+    animation: fundoAnimado 10s infinite alternate ease-in-out;
+
+}
+
+@keyframes fundoAnimado {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 100% 50%; }
+}
+
+}
+
+/* TOPO ANIMADO */
+header {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(90deg, #ff6b6b, #ffcc00, #4ddff9);
+    animation: brilho 4s infinite alternate;
+}
+
+@keyframes brilho {
+    0% { filter: brightness(1); }
+    100% { filter: brightness(1.4); }
+}
+
+.titulo-animado {
+    font-size: 40px;
+   
+    animation: pular 1.5s infinite ease-in-out;
+    color: white;
+    text-shadow: 3px 3px 0 #000;
+	font-family: "Rubik Glitch", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@keyframes pular {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0); }
+}
+
+/* MENU */
+nav {
+    display: flex;
+    justify-content: center;   /* Centraliza os links */
+    gap: 20px;                 /* Espaço entre eles */
+    width: 100%;
+}
+
+nav a {
+    font-size: 20px;
+    text-decoration: none;
+    color: #fff;
+    padding: 10px 18px;
+    background: #ff8c42;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #ffe45e;
+    transform: scale(1.2);
+}
+
+/* PÁGINA INICIAL */
+.centro {
+    text-align: center;
+    padding: 20px;
+}
+
+.img-centro {
+    width: 300px;
+    animation: balancar 2s infinite ease-in-out;
+}
+
+@keyframes balancar {
+    0% { transform: rotate(0); }
+    50% { transform: rotate(3deg); }
+    100% { transform: rotate(0); }
+}
+
+.texto {
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+/* PERSONAGENS */
+.personagens {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    width: 250px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 3px 3px 10px #0004;
+}
+
+.card:hover {
+    transform: scale(1.15) rotate(2deg);
+    background: #ffe066;
+}
+
+.card img {
+    width: 150px;
+}
+
+/* JOGO */
+.titulo-jogo {
+    text-align: center;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.jogo-container {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.esferas img {
+    width: 100px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s;
+}
+
+.esfera:hover {
+    transform: scale(1.2);
+}
+
+.pegou {
+    opacity: 0.3;
+    transform: scale(0.7);
+}
+
+
+.rubik-glitch-regular {
+  font-family: "Rubik Glitch", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
